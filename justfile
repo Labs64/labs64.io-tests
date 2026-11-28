@@ -30,7 +30,7 @@ default:
     @echo 'labs64.io-tests: the Robot Framework suites against a running stack. From the workspace: just tests <recipe>'
     @just --list --unsorted --list-heading ''
 
-# Recipes by group (docs/justfiles.md in labs64.io-workspace): one file per group, in list order.
+# Recipes by group (development/justfiles.md in labs64.io-docs): one file per group, in list order.
 import 'just/setup.just'
 import 'just/tests.just'
 import 'just/psp-stub.just'

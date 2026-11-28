@@ -1,4 +1,4 @@
-# Group `psp stub` (docs/justfiles.md in labs64.io-workspace). Imported by the justfile.
+# Group `psp stub` (development/justfiles.md in labs64.io-docs). Imported by the justfile.
 
 # Start a blank host-side WireMock process. Provider suites register their versioned
 # mappings through the Admin API, so this also works when Docker cannot mount devcontainer paths.

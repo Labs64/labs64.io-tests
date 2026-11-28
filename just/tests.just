@@ -1,4 +1,4 @@
-# Group `tests` (docs/justfiles.md in labs64.io-workspace). Imported by the justfile.
+# Group `tests` (development/justfiles.md in labs64.io-docs). Imported by the justfile.
 
 # Internal: run robot with a stdout-safe console mode (see ROBOT above), then surface the real
 # result three ways so nothing is hidden by that: (1) a pass/fail/skip count parsed straight

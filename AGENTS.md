@@ -38,8 +38,8 @@ each module's `authz.robot`.
 to `results/`) — `just` lists every recipe by group (`tests`, `psp stub`, `quality gates`); `just smoke`,
 `just regression`, `just test-module <name>` and `just open-log` are the common ones. From the workspace the same
 recipes are `just tests <recipe>`. It's a thin wrapper, not a framework layer: every recipe still shells out to plain
-`robot` — see "What NOT to do" below. The justfile follows the ecosystem convention (labs64.io-workspace
-`docs/justfiles.md`): a new recipe goes in `just/<group>.just`.
+`robot` — see "What NOT to do" below. The justfile follows the ecosystem convention
+(`labs64.io-docs/development/justfiles.md`): a new recipe goes in `just/<group>.just`.
 
 Run `just ci` before claiming a suite change works: it is what the pull-request check (`static-checks`) runs, step for
 step. It checks the generated auth-enforcement suite (`just check-auth-suite`) and runs `just dryrun`, which is
