@@ -2,7 +2,7 @@ name: labs64io-tests-psp-stub
 
 services:
   wiremock:
-    image: wiremock/wiremock:3.13.2
+    image: wiremock/wiremock:3.13.3
     ports:
       - "${PSP_STUB_PORT:-8090}:8080"
     # Provider suites install their versioned mappings through WireMock's Admin API.
