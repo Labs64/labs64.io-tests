@@ -89,6 +89,11 @@ payment-gateway GET /payment-transactions/{paymentTransactionId} rejects anonymo
     [Tags]    payment-gateway    smoke    auth    auth-enforcement    generated
     Protected Operation Should Reject Anonymous Access    ${PAYMENT_GATEWAY_BASE_URL}    GET    /payment-transactions/sample
 
+payment-gateway POST /payment-transactions/{paymentTransactionId}/resolve rejects anonymous callers
+    [Documentation]    resolvePaymentTransaction declares x-labs64.auth requiring a tenant and scope(s) payment-transaction:resolve. An unauthenticated call must be refused at the edge.
+    [Tags]    payment-gateway    smoke    auth    auth-enforcement    generated
+    Protected Operation Should Reject Anonymous Access    ${PAYMENT_GATEWAY_BASE_URL}    POST    /payment-transactions/sample/resolve
+
 checkout GET /customers rejects anonymous callers
     [Documentation]    listCustomers declares x-labs64.auth requiring a tenant and scope(s) customer:read. An unauthenticated call must be refused at the edge.
     [Tags]    checkout    smoke    auth    auth-enforcement    generated    not-ga
